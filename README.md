@@ -21,4 +21,4 @@ Repo rows reuse my existing `.item-row` list styling so they match the rest of t
 ![Repositories section](repo.png)
 
 ## Reflection
-This was my first time fetching live data from an external API rather than using data I wrote myself. The trickiest part was making sure the UI still looked intentional even when the data was incomplete. Fpr example, some repos don't have a description or a detected language, so I had to handle those `null` cases explicitly rather than letting "null" show up as text on the page.
+This was my first time fetching live data from an external API rather than using data I wrote myself. The trickiest part was making sure the UI still looked intentional even when the data was incomplete. For example, some repos don't have a description or a detected language, so I had to handle those `null` cases explicitly rather than letting "null" show up as text on the page.
